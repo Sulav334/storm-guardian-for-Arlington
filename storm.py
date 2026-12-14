@@ -1,5 +1,4 @@
-"""Storm Guardian, step 1: print the weather alerts in effect right now."""
-
+"""Storm Guardian: watch National Weather Service alerts."""
 import json
 import sys
 import time
