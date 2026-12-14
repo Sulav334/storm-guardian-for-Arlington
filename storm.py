@@ -9,7 +9,7 @@ import urllib.request
 LAT, LON = 32.7357, -97.1081
 
 # The weather service asks every app to say who it is.
-USER_AGENT = "storm-guardian (github.com/YOUR_USERNAME)"
+USER_AGENT = "storm-guardian (github.com/Sulav334)"
 
 API = "https://api.weather.gov/alerts/active"
 
